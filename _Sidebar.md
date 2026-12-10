@@ -19,4 +19,6 @@
 **Developers**
 - [Building from source](Building-from-Source)
 
+**[About](About)**
+
 [Download Umbra.exe](https://github.com/YoItSoul/Sub-Umbra-Browser/releases/latest)

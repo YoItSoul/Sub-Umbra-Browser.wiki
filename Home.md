@@ -27,5 +27,9 @@ ghost tabs through Tor, a built-in password vault and family controls.
 
 - [Building from source](Building-from-Source): build, project layout, releases and update signing
 
+## About
+
+- [About Umbra](About): the name, what it's built on, support and license
+
 Umbra is free, with no ads and no accounts. If it's useful to you, you can
 [support it on Ko-fi](https://ko-fi.com/studioblack). Made by Studio Black.
