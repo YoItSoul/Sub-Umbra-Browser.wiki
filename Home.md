@@ -1,7 +1,7 @@
 # Sub Umbra Browser
 
-A quiet, dark, private browser for Windows 10 and 11: one small program on the Chromium engine, with
-ghost tabs through Tor, a built-in password vault and family controls.
+A private browser for Windows 10 and 11. It's one small program that runs on the Chromium engine
+built into Windows, and it comes with ghost tabs through Tor, a password vault and parental controls.
 
 **[Download Umbra.exe](https://github.com/YoItSoul/Sub-Umbra-Browser/releases/latest)**
 
@@ -14,12 +14,12 @@ ghost tabs through Tor, a built-in password vault and family controls.
 ## Features
 
 - [Privacy](Privacy): ad and tracker blocking, HTTPS-only, encrypted DNS, cookies, what Umbra contacts
-- [Ghost tabs](Ghost-Tabs): private tabs through Tor that leave nothing behind
+- [Ghost tabs](Ghost-Tabs): private tabs through Tor that aren't kept after you close them
 - [Umbra Vault](Umbra-Vault): the built-in password manager
 - [History](History): searchable history and the accountability lock
 - [Kid mode](Kid-Mode): approved sites, filtering, screen lock, screen time
 - [Family sync](Family-Sync): see and answer a child's requests from another computer
-- [Safety and focus](Safety-and-Focus): the same protections, opt-in, for adults
+- [Safety and focus](Safety-and-Focus): kid mode's protections, for adults who want them
 - [Security](Security): how Umbra hardens itself and the pages you visit
 - [Performance](Performance): start-up, tab sleeping, cache limits
 

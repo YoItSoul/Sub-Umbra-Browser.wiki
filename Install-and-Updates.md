@@ -5,9 +5,8 @@
 1. Download `Umbra.exe` from the [latest release](https://github.com/YoItSoul/Sub-Umbra-Browser/releases/latest)
    and run it. There is no installer; your settings live in `%LOCALAPPDATA%\Umbra`.
 2. Nothing else to install: Umbra runs on the Chromium engine (WebView2) built into Windows 10 and 11.
-3. Umbra isn't code-signed yet, so Windows may say "Windows protected your PC". Choose **More info**,
-   then **Run anyway**. Each release lists the file's SHA-256 so you can check your download:
-   `Get-FileHash .\Umbra.exe` in PowerShell.
+3. Since 0.1.7, `Umbra.exe` is code-signed by Studio Black. Each release also lists the file's SHA-256
+   so you can check your download: `Get-FileHash .\Umbra.exe` in PowerShell.
 
 If Microsoft Defender flags it, see [Defender false positives](Defender-False-Positives).
 

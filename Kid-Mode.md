@@ -8,9 +8,9 @@ To manage kid mode from another computer, see [Family sync](Family-Sync).
 
 ## Approved sites only
 
-Filters judge whole sites, and plenty of sites that pass a filter still talk about things kids
-shouldn't stumble into. "Approved sites only" (on by default, and set by the under-6 and 6-to-12
-presets) turns it around: nothing opens unless a parent approved it.
+Filters judge whole sites, and plenty of sites that pass a filter still have things kids shouldn't
+stumble into. With "Approved sites only" (on by default, and set by the under-6 and 6-to-12 presets),
+nothing opens unless a parent approved it.
 
 - **Starter sites:** well-known children's sites (PBS KIDS, Starfall, National Geographic Kids, NASA
   Space Place, Khan Academy, Code.org and others) to tick one by one. Nothing is approved until ticked.
@@ -22,7 +22,7 @@ presets) turns it around: nothing opens unless a parent approved it.
   Kid mode, where a parent approves the site, just that page, or the channel, or declines.
 - **Tiles for kids who can't read yet:** the new-tab page shows the approved sites as tiles with each
   site's own picture. A Home button next to Reload goes back to them from anywhere, and a blocked page
-  offers "Go back", "My sites" and the same tiles, so a block is never a dead end.
+  offers "Go back", "My sites" and the same tiles.
 - **Search:** only through Kiddle, a search engine for kids, and only if a parent approved it; its
   results still open only when approved.
 - Embedded parts of an approved page (the same site, a YouTube player, "are you human" checks) load;
@@ -43,7 +43,7 @@ In layers:
   moment, so it is logged as an exposure.
 - Downloads are blocked, developer tools are off, and the vault isn't available.
 
-Blocked pages say why in plain language. The parent, after entering the code, sees the address and
+Blocked pages tell the child why they were blocked. The parent, after entering the code, sees the address and
 each specific reason without opening the page, and can allow the site. Blocked searches and exposures
 appear as alerts with a badge. Kids can see their own history but not clear it.
 
@@ -57,8 +57,8 @@ Windows file dialog that can start programs. The parent's code lifts the lock fo
 
 ### A kids' Windows account
 
-Windows never lets a program block Ctrl+Alt+Del, and from there Task Manager can close Umbra. A kids'
-Windows account closes that gap:
+Windows never lets a program block Ctrl+Alt+Del, and from there Task Manager can close Umbra. To stop
+that, give your child their own Windows account:
 
 1. In your own (administrator) account, Settings, Kid mode: **Install Umbra for all accounts**
    (copies Umbra to Program Files; asks for your Windows password).
@@ -90,7 +90,7 @@ Defaults follow AAP and WHO guidance, with age presets (under 6, 6 to 12, 13+):
   empties as the break runs; the page comes back by itself. A parent can end a break early with the
   code.
 - **When time is up,** browsing ends at a natural stopping point (when the video or sound ends, at
-  most 10 minutes later), with a calm screen and no countdown. A parent can add 15 minutes or an hour.
+  most 10 minutes later), with a plain screen and no countdown. A parent can add 15 minutes or an hour.
 - **"Take a breath":** a 10-second pause before habit-forming sites, with a "Never mind" button.
 - **Calm YouTube:** no autoplay, Shorts open as normal videos, no recommendation feeds or end screens.
 - Autoplay off everywhere; unread counts hidden from tab titles.

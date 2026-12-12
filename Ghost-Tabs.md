@@ -1,6 +1,6 @@
 # Ghost tabs
 
-Private tabs that go through Tor and leave nothing behind.
+Private tabs that go through Tor. Nothing from them is kept on your PC after you close them.
 
 ![A ghost tab through Tor](https://raw.githubusercontent.com/YoItSoul/Sub-Umbra-Browser/main/assets/screenshots/ghost.png)
 
@@ -12,7 +12,7 @@ Private tabs that go through Tor and leave nothing behind.
   Privacy, with **Remove Tor**). Once Tor is ready, the ghost tab opens by itself.
 - Ghost tabs wait, showing "Connecting to Tor" and a percentage, until Tor is connected.
 
-## What they leave behind
+## What's kept
 
 - Cookies, cache and storage live in memory and are gone when the last ghost tab closes.
 - Ghost tabs never enter history, the saved session, the reopen-closed-tab list or the list of sites

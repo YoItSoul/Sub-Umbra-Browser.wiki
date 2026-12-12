@@ -24,10 +24,10 @@ Explorer for the upload. Add the detection name from Windows Security, Protectio
 
 ## Why it happens
 
-Without a code-signing certificate, Defender judges Umbra by its traits. Umbra is built to look like
+An unsigned program is judged by its traits, as Umbra was before 0.1.7. Umbra is built to look like
 what it is: the exe carries full version details (company, description, copyright), a normal debug
 directory naming only `Umbra.pdb` (no local paths), and no keyboard-polling import.
 
 Defender has flagged test copies run from the Temp folder with a remote debugging port open, which is
 what cookie-stealing malware does; the same exe scans clean, and Umbra itself refuses that port
-outside its developer mode. Code signing is the lasting fix.
+outside its developer mode. Releases from 0.1.7 on are code-signed, which should make this rarer.

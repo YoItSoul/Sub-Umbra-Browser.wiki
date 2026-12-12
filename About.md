@@ -1,6 +1,6 @@
 # About
 
-Sub Umbra Browser is a quiet, dark, private browser for Windows 10 and 11, made by Studio Black. It is
+Sub Umbra Browser is a private browser for Windows 10 and 11, made by Studio Black. It's
 one small program (about 1.5 MB) on the Chromium engine built into Windows, with no installer, no
 accounts and no ads.
 

@@ -35,7 +35,7 @@ on) are shown dimmed with the reason, instead of hidden.
   Duplicates are skipped.
 - Import passwords from a CSV export: see [Umbra Vault](Umbra-Vault#importing-passwords).
 
-## Other touches
+## Zoom and downloads
 
 - A zoomed page shows its zoom (for example "125%") in the address bar; click it to reset.
 - A Downloads button appears once something has been downloaded.
